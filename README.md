@@ -203,6 +203,4 @@ GitHub: [@hrushii1305](https://github.com/hrushii1305)
 
 ---
 
-## 📄 License
 
-This project is open source and available under the MIT License.
