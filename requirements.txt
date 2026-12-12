@@ -11,3 +11,4 @@ python-dotenv
 redis==5.0.1
 slowapi
 alembic
+psycopg[binary]
